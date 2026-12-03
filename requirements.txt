@@ -1,0 +1,12 @@
+# Python 3.10
+# 설치: pip install -r requirements.txt
+# ※ 버전이 없는 줄은 내 환경에서 `pip list` 로 확인해서 ==버전 을 붙일 것
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+protobuf==4.25.3
+torch
+numpy
+pandas
+matplotlib
+scikit-learn
+viser
