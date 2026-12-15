@@ -1,0 +1,62 @@
+group,vid,seg_id,start,end,label,split,crop,use,note
+seoul,exp_seoul_station,01,0:51.5,0:53.9,hesitation,train,0.22 0 0.55 1,1,wide - woman standing beside kiosks watching
+seoul,exp_seoul_station,02,0:55.2,0:57.9,help_seeking,train,0 0 0.42 1,1,"asks man at kiosk ""can you help me"""
+seoul,exp_seoul_station,03,1:22.2,1:31.9,help_seeking,train,0.2 0 0.6 1,1,wide - asks young man for help
+seoul,exp_seoul_station,04,1:34.2,1:37.9,normal,train,,1,helper presses kiosk buttons (close)
+seoul,exp_seoul_station,05,1:44.2,1:47.9,normal,train,,1,helper operating kiosk (close)
+seoul,exp_seoul_station,06,1:49.2,1:51.9,normal,train,0.3 0 0.8 1,1,helper operating kiosk
+seoul,exp_seoul_station,07,1:52.2,1:54.9,normal,train,,1,helper operating kiosk (close)
+seoul,exp_seoul_station,08,2:47.2,2:50.0,hesitation,train,,1,woman at kiosk looking at screen not pressing
+seoul,exp_seoul_station,09,2:58.2,2:59.9,help_seeking,train,,0,turns to backpack man and asks [disabled: pose tracked the helper]
+seoul,exp_seoul_station,09b,2:58.2,2:59.9,help_seeking,train,0 0 0.42 1,1,turns to backpack man and asks (crop on woman)
+seoul,exp_seoul_station,10,3:08.2,3:09.9,help_seeking,train,,1,approaches woman to ask
+seoul,exp_seoul_station,11,3:22.2,3:23.9,hesitation,train,0.2 0 0.5 1,1,wide - standing at kiosk
+seoul,exp_seoul_station,12,3:39.2,3:42.9,hesitation,train,0.2 0 0.5 1,1,wide - standing looking around
+seoul,exp_seoul_station,13,3:46.2,3:47.9,help_seeking,train,0.2 0 0.55 1,1,wide - excuse me to passer-by
+seoul,exp_seoul_station,14,4:05.2,4:06.9,hesitation,train,0.2 0 0.55 1,1,wide - standing at kiosk
+seoul,exp_seoul_station,15,4:27.2,4:30.9,hesitation,train,0.2 0 0.5 1,1,wide - standing at kiosk
+seoul,exp_seoul_station,16,4:44.2,4:47.9,give_up,train,0.3 0 0.7 1,1,wide - walking away across hall
+seoul,exp_seoul_station,17,4:48.3,4:49.9,hesitation,train,0.2 0 0.55 1,1,wide - standing near kiosks
+seoul,exp_seoul_station,18,4:50.3,4:53.9,hesitation,train,0 0 0.4 1,1,stands still while someone else operates
+seoul,exp_seoul_station,19,5:00.3,5:01.9,help_seeking,train,0.2 0 0.6 1,1,wide - talking to woman for help
+seoul,exp_seoul_station,20,5:43.3,5:44.9,normal,train,0.15 0 0.6 1,1,wide - bending at kiosk operating
+seoul,exp_seoul_station,21,5:53.4,5:56.9,hesitation,train,0.2 0 0.6 1,1,wide - standing near kiosks
+seoul,exp_seoul_station,22,6:27.4,6:30.9,give_up,train,0 0 0.45 1,1,wide - person walking away
+seoul,exp_seoul_station,23,6:34.4,6:37.9,give_up,train,0 0 0.45 1,1,wide - person walking
+blindexp,exp_blind,01,0:00.0,0:02.9,hesitation,test,0.52 0 0.75 1,1,wide BK - man at kiosk asks how to do this
+blindexp,exp_blind,02,0:04.0,0:05.9,help_seeking,test,0.4 0 0.65 1,1,KFC - calls excuse me at kiosk
+blindexp,exp_blind,03,0:10.0,0:14.9,normal,test,0.3 0 0.5 1,1,KFC - helper operates kiosk
+blindexp,exp_blind,04,0:40.0,0:43.9,hesitation,test,0.5 0 0.75 1,1,wide BK - standing at kiosk unsure
+blindexp,exp_blind,05,0:48.0,0:51.9,give_up,test,0.15 0 0.6 1,1,wide BK - person walks away from kiosks
+blindexp,exp_blind,06,0:53.0,0:55.9,normal,test,0.38 0 0.58 1,1,wide BK - customer ordering
+blindexp,exp_blind,07,1:18.0,1:20.9,hesitation,test,0.4 0 0.65 1,1,KFC - feeling the screen
+blindexp,exp_blind,08,1:21.0,1:24.9,hesitation,test,0.25 0 0.65 1,1,KFC close - hand on screen not progressing
+blindexp,exp_blind,09,1:25.0,1:27.9,normal,test,0.25 0 0.47 1,1,wide BK - customer ordering
+blindexp,exp_blind,10,1:34.0,1:37.9,hesitation,test,0.12 0 0.4 1,1,KFC - what should I do
+blindexp,exp_blind,11,1:38.0,1:40.9,hesitation,test,0.38 0 0.6 1,1,KFC - standing at kiosk
+blindexp,exp_blind,12,1:41.0,1:42.9,normal,test,0.5 0 0.7 1,1,wide BK - customer ordering
+blindexp,exp_blind,13,1:48.0,1:50.9,normal,test,0.62 0 0.82 1,1,wide BK - customer ordering
+blindexp,exp_blind,14,6:08.0,6:10.9,give_up,test,,1,walks away from kiosk (back view)
+blindexp,exp_blind,15,6:12.0,6:15.9,give_up,test,,1,walks away from kiosk (back view)
+blindexp,exp_blind,16,6:16.0,6:18.9,help_seeking,test,0.38 0 0.65 1,1,KFC - calls excuse me x4
+blindexp,exp_blind,17,6:19.0,6:24.9,help_seeking,test,,1,KFC close - turns and calls for help
+blindexp,exp_blind,18,6:26.0,6:35.9,normal,test,0.3 0 0.52 1,1,KFC - helper operates kiosk
+disabledexp,exp_disabled,01,3:12.0,3:13.9,normal,train,0.75 0 1 1,1,wide ticket machines - man operating
+ggnews,gg_senior_class,01,0:32.0,0:33.9,hesitation,train,0.35 0 0.6 1,1,senior standing at cafe kiosk unsure
+ggnews,gg_senior_class,02,1:17.0,1:19.9,normal,train,0 0 0.5 1,1,senior touches kiosk in class
+wonju,wonju_bus,01,0:33.0,0:40.9,normal,train,0.15 0 0.75 1,1,senior pressing ticket kiosk (back view)
+wonju,wonju_bus,02,2:15.1,2:17.9,normal,train,0.15 0 0.85 1,1,senior bending and pressing kiosk
+ytnfear,ytn_fear,01,1:48.1,1:50.9,normal,train,,1,senior presses kiosk with instructor (close)
+ytnfear,ytn_fear,02,1:51.1,1:54.9,normal,train,0.05 0 0.5 1,1,senior operates McDonalds kiosk (back view)
+ytnfear,ytn_fear,03,1:58.1,2:00.9,normal,train,,1,senior presses kiosk menu
+digilit,digital_literacy,01,1:51.1,1:53.9,normal,train,0.35 0 1 1,1,instructor touches kiosk menu
+digilit,digital_literacy,02,2:00.1,2:03.9,normal,train,,1,arm pressing kiosk (close)
+mobeom,mobeomsaeng,01,1:48.1,1:53.9,normal,train,,1,instructor presses McDonalds kiosk menu
+mobeom,mobeomsaeng,02,2:24.1,2:31.9,normal,train,,1,instructor presses kiosk options
+mobeom,mobeomsaeng,03,2:36.2,2:42.9,normal,train,,1,instructor presses kiosk size option
+seoul,exp_seoul_station,24,2:43.2,2:45.9,give_up,train,0.25 0 0.6 1,1,wide - woman walks away from the kiosk row
+seoul,exp_seoul_station,25,1:02.1,1:04.9,give_up,train,0.45 0 0.85 1,1,wide - person walks away from kiosks
+seoul,exp_seoul_station,26,0:51.5,0:53.9,normal,train,0.52 0 0.75 1,1,wide - man operating kiosk (far)
+seoul,exp_seoul_station,27,3:22.2,3:23.9,normal,train,0.52 0 0.72 1,1,wide - man operating kiosk (far)
+seoul,exp_seoul_station,28,3:56.2,3:58.9,normal,train,0.48 0 0.75 1,1,wide - soldier operating kiosk (far)
+seoul,exp_seoul_station,29,4:27.3,4:30.9,normal,train,0.38 0 0.6 1,1,wide - traveller operating kiosk (far)

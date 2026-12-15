@@ -1,0 +1,17 @@
+# Python 3.10.22 (Windows 11, RTX 4060). Versions copied from `pip freeze` of the environment used for the report.
+# PyTorch with CUDA 12.1:  pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+#   (CPU only also works: pip install torch==2.5.1)
+torch==2.5.1
+mediapipe==0.10.21
+protobuf==4.25.3
+numpy==1.26.4
+opencv-python==4.11.0.86
+pandas==2.3.3
+matplotlib==3.10.9
+scikit-learn==1.7.2
+# only needed to re-download the source videos (step 0)
+yt-dlp==2026.10.21
+pytubefix==11.4.0
+nodejs-wheel-binaries==24.19.0
+# only needed for the 3D viewer in scripts/p4_predict.py
+viser==1.1.1

@@ -1,0 +1,49 @@
+=== baseline: E0 {'feat': 'raw', 'model': 'mlp', 'epochs': 40}
+per-seed (mean±std): win_f1 0.171±0.014  clip_f1 0.125±0.000  win_acc 0.269  clip_acc 0.294
+window level (seed-averaged probabilities):
+              precision    recall  f1-score   support
+
+      normal       0.00      0.00      0.00        38
+  hesitation       0.29      0.86      0.43        28
+help_seeking       0.00      0.00      0.00        16
+     give_up       1.00      0.06      0.12        16
+
+    accuracy                           0.26        98
+   macro avg       0.32      0.23      0.14        98
+weighted avg       0.25      0.26      0.14        98
+clip level:
+              precision    recall  f1-score   support
+
+      normal       0.00      0.00      0.00         5
+  hesitation       0.36      0.83      0.50         6
+help_seeking       0.00      0.00      0.00         3
+     give_up       0.00      0.00      0.00         3
+
+    accuracy                           0.29        17
+   macro avg       0.09      0.21      0.12        17
+weighted avg       0.13      0.29      0.18        17
+
+=== final: E5 {'feat': 'normv', 'model': 'gru', 'cw': True, 'epochs': 40}
+per-seed (mean±std): win_f1 0.109±0.008  clip_f1 0.092±0.012  win_acc 0.167  clip_acc 0.196
+window level (seed-averaged probabilities):
+              precision    recall  f1-score   support
+
+      normal       0.00      0.00      0.00        38
+  hesitation       0.21      0.57      0.31        28
+help_seeking       0.00      0.00      0.00        16
+     give_up       0.20      0.12      0.15        16
+
+    accuracy                           0.18        98
+   macro avg       0.10      0.17      0.12        98
+weighted avg       0.09      0.18      0.11        98
+clip level:
+              precision    recall  f1-score   support
+
+      normal       0.00      0.00      0.00         5
+  hesitation       0.25      0.50      0.33         6
+help_seeking       0.00      0.00      0.00         3
+     give_up       0.00      0.00      0.00         3
+
+    accuracy                           0.18        17
+   macro avg       0.06      0.12      0.08        17
+weighted avg       0.09      0.18      0.12        17

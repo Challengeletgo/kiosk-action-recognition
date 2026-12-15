@@ -1,0 +1,21 @@
+# source videos and anything cut from them are never committed (copyright / privacy)
+*.mp4
+*.mov
+*.avi
+*.part
+demo/
+work/
+# local helper scripts and logs from the Windows runner
+*_log.txt
+*_done.txt
+probe*.bat
+setup_env.bat
+run_*.bat
+git_push.bat
+*.webm
+*.mkv
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
