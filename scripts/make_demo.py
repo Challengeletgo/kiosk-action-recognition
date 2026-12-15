@@ -5,7 +5,7 @@ For each TEST segment in data/segments.csv:
   - each frame shows the probability bars of the window that ends at that frame, the true label and the prediction.
 Output: demo/demo.mp4 (the demo goes to E-class, it is NOT committed to GitHub).
 
-Usage: python scripts/make_demo.py [--max_clips 12]
+Usage: python scripts/make_demo.py [--max_clips 99]
 """
 import argparse, csv, json, os, sys
 from pathlib import Path
@@ -21,7 +21,7 @@ from src.data import Standardizer, featurize, CLASSES                 # noqa: E4
 from src.models import build_model                                     # noqa: E402
 from tools.t3_extract_keypoints import parse_t                         # noqa: E402
 
-VIDEO_DIR = Path(os.environ.get("KIOSK_VIDEO_DIR", r"D:\kiosk_work\videos"))
+VIDEO_DIR = Path(os.environ.get("KIOSK_VIDEO_DIR", ROOT / "videos"))  # repo-relative default; override with env var
 OUT = ROOT / "demo"; OUT.mkdir(exist_ok=True)
 W_OUT, H_OUT = 1280, 720
 COLORS = [(80, 175, 76), (0, 165, 255), (60, 60, 230), (180, 105, 255)]   # BGR per class
@@ -90,7 +90,7 @@ def title_card(text, sub, n):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--max_clips", type=int, default=12)
+    ap = argparse.ArgumentParser(); ap.add_argument("--max_clips", type=int, default=99)
     a = ap.parse_args()
     model, std, cfg = load_model()
     segs = [s for s in csv.DictReader(open(ROOT / "data" / "segments.csv", encoding="utf-8"))

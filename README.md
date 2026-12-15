@@ -33,6 +33,13 @@ pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121   # 
 pip install -r requirements.txt
 ```
 
+## Quick check (1 minute, after Download ZIP)
+
+```bash
+pip install -r requirements.txt
+python scripts/evaluate_checkpoint.py     # scores the saved final model (E11) on the test keypoints, no training
+```
+
 ## Reproduce the results (keypoints are included, no video needed)
 
 ```bash
@@ -40,6 +47,7 @@ python scripts/run_experiments.py --seeds 3 --epochs 40 --k 5   # ladder E0..E12
 python scripts/final_eval.py --final E11                          # final model on all train data, evaluated on test
 python scripts/final_eval.py --final BEST_CV                      # (comparison) the config with the best CV score (E3)
 python scripts/test_all.py                                        # post-hoc: every config on the test video
+python scripts/compare_pair.py --a E6 --b E11                     # before/after: only the input features differ
 python scripts/domain_analysis.py                                 # same-video vs new-video experiment, PCA
 python scripts/make_figures.py                                    # figures in results/
 ```
@@ -52,7 +60,7 @@ Seeds are fixed (`src/train.py: set_seed`), so numbers match up to GPU non-deter
 ## Rebuild the dataset from scratch (optional)
 
 ```bash
-python tools/t1_download.py            # downloads the videos in data/sources.csv to D:\kiosk_work\videos (KIOSK_VIDEO_DIR)
+python tools/t1_download.py            # downloads the videos in data/sources.csv to ./videos (or set KIOSK_VIDEO_DIR)
 python tools/t2_contact_sheets.py      # 1 frame/s preview sheets with pose overlay, used to label segments by hand
 python tools/t3_extract_keypoints.py   # cuts every row of data/segments.csv and saves keypoints
 python scripts/make_demo.py            # demo video with live predictions (needs the videos; not committed)
@@ -105,6 +113,13 @@ Test = the held-out `exp_blind` video (17 clips, 98 windows), 3 seeds, macro-F1.
    **Caveat:** E11 was confirmed on the test video after the v2 analysis, so its test score is optimistic; selecting by
    CV alone would have given E3. Across the 13 configs, CV and test scores are uncorrelated.
 
+### Before/after: the most confused pair (E6 → E11, only the input features change)
+
+`results/pair_E6_vs_E11.png`. With E6 (normv features) 33 of 38 test `normal` windows were predicted as `hesitation`
+and `give_up` recall was 0.19. With E11 (inv) `give_up` recall rose to 0.94 and clip macro-F1 from 0.29 to 0.34,
+**but** `hesitation` recall fell from 0.71 to 0.46 and `normal` windows now go to `give_up` (31/38):
+the default answer moved from `hesitation` to `give_up` rather than the confusion being solved.
+
 ### Remaining failures
 
 * `help_seeking` is never recognised on the test video: there the cue is a spoken "excuse me", barely visible in pose.
@@ -118,7 +133,8 @@ Code: `src/features.py`, `src/augment.py`, `src/models.py`, `src/train.py`, `scr
 ```
 data/      sources.csv, segments.csv, keypoints/{train,test}/<class>/*.npz
 src/       features, augmentation, models, training loop
-scripts/   run_experiments.py, final_eval.py, test_all.py, domain_analysis.py, make_figures.py, make_demo.py
+scripts/   run_experiments.py, final_eval.py, test_all.py, compare_pair.py, domain_analysis.py,
+           evaluate_checkpoint.py, make_figures.py, make_demo.py  (p1-p5: course baseline scripts)
 tools/     t1_download.py, t2_contact_sheets.py, t3_extract_keypoints.py
 results/   tables and figures used in the report (history/ = earlier rounds)
 checkpoints/ final_model.pth, final_model.json

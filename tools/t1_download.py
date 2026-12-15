@@ -7,7 +7,7 @@ import csv, os, sys, glob, shutil, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-VIDEO_DIR = Path(os.environ.get("KIOSK_VIDEO_DIR", r"D:\kiosk_work\videos"))
+VIDEO_DIR = Path(os.environ.get("KIOSK_VIDEO_DIR", ROOT / "videos"))  # repo-relative default; override with env var
 VIDEO_DIR.mkdir(parents=True, exist_ok=True)
 
 

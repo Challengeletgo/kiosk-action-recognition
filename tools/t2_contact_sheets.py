@@ -5,7 +5,7 @@ import cv2, numpy as np
 import mediapipe as mp
 
 ROOT = Path(__file__).resolve().parent.parent
-VIDEO_DIR = Path(os.environ.get("KIOSK_VIDEO_DIR", r"D:\kiosk_work\videos"))
+VIDEO_DIR = Path(os.environ.get("KIOSK_VIDEO_DIR", ROOT / "videos"))  # repo-relative default; override with env var
 OUT = ROOT / "work" / "sheets"; OUT.mkdir(parents=True, exist_ok=True)
 STEP = float(os.environ.get("SHEET_STEP", "1.0"))
 TW, COLS, ROWS = 300, 6, 6
